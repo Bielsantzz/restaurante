@@ -1,0 +1,44 @@
+body{
+    font-size: 18px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+    padding: 20px;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url('https://www.estadao.com.br/resizer/v2/55KZ7ARSMZDZHPZQBZ5ZPPUHL4.jpeg?quality=80&auth=b4003bdd06f159014bf36aa765d81a2e214f1f6155c2b621c640d6d816671b07&width=1075&height=527&smart=true');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.conteiner{
+    width: 700px;
+    padding: 20px;
+    background-color: rgba(255, 252, 252, 0.8);
+    border-radius: 12px;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+}
+h1{
+    font-size: 20px;
+    color: #000000;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.menu, .quantidade{
+    padding: 10px;
+    font-size: 12px;
+    margin-left: 10px;
+}
+
+button{
+    padding: 15px;
+    font-size: 12px;
+    background-color: #000000;
+    color: antiquewhite;
+    border: none;
+    cursor: pointer;
+}

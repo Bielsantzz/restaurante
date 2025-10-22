@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorveteria</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="conteiner">
+        <section class="menu">
+            <h1>Sorveteria do Gabe</h1>
+            <label>Selecione um prato</label>
+            <select id='prato'>
+                <option value="0">Selecione seu sabor :</option>
+                <option value="27">Maracuja R$ 10</option>
+                <option value="15">Chocolate R$ 10</option>
+                <option value="17">Morango R$10 </option>
+                <option value="25">Goiaba R$20 </option>
+                <option value="31">Pistache R$10 </option>
+                <option value="10">Diamante Negro R$ 10</option>
+                <option value="8">Café R$ 10</option>
+                <option value="5">Ouro Branco R$ 10</option>
+                <option value="7">Kiwi R$ 10</option>
+
+            </select>
+            <div class="quantidade">
+                <label>Quantidade</label>
+                <input type="number" id="quantidade" max="10" value="1" required>
+            </div>
+            <button onclick="calculartotal()">Calcular</button>
+
+            <p id="resultado"></p>
+        </section>
+
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
